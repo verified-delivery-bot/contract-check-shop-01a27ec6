@@ -1,4 +1,4 @@
-"""Deterministic policy for Contract check shop release 1.0.0.
+"""Deterministic policy for Contract check shop release 1.1.0.
 
 Thresholds are copied from the client SOP at build time. Delivery
 decisions compare the request to these gates exactly.
